@@ -1,0 +1,77 @@
+[
+    {
+        "_id": {
+            "secondaryCategory": "Anlytics"
+        },
+        "pages": [
+            {
+                "_id": "0",
+                "alias": "finansical-analytics",
+                "title": "Courses of Financical Analytics",
+                "category": "Financical Analytics"
+            },
+            {
+                "_id": "1",
+                "alias": "big-data",
+                "title": "Courses of Financical Analytics",
+                "category": "Financical Analytics"
+            },
+            {
+                "_id": "2",
+                "alias": "data-science",
+                "title": "Courses of Financical Analytics",
+                "category": "Financical Analytics"
+            },
+            {
+                "_id": "3",
+                "alias": "machine-learning",
+                "title": "Courses of Financical Analytics",
+                "category": "Financical Analytics"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "secondaryCategory": "Business"
+        },
+        "pages": [
+            {
+                "_id": "0",
+                "alias": "finansovaja-gramotnost",
+                "title": "Courses of Financical Brain",
+                "category": "Financical Brain"
+            },
+            {
+                "_id": "1",
+                "alias": "predprinimetelstvo",
+                "title": "Courses of Enterpreneurs",
+                "category": "Enterpreneurs"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "secondaryCategory": "Design"
+        },
+        "pages": [
+            {
+                "_id": "0",
+                "alias": "graphic-design",
+                "title": "Courses of Graphic Design",
+                "category": "Graphic Design"
+            },
+            {
+                "_id": "1",
+                "alias": "design-interiors",
+                "title": "Courses of Design Interiors",
+                "category": "Design Interiors"
+            },
+            {
+                "_id": "2",
+                "alias": "web-design",
+                "title": "Courses of Web Design",
+                "category": "Web Design"
+            }
+        ]
+    }
+]

@@ -1,0 +1,22 @@
+.upWrapper {
+    text-align: center;
+}
+
+.upIcon {
+    height: 50px;
+    width: 50px;
+    color: white;
+    background-color: blueviolet;
+    padding: 10px;    
+    border: 1px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+    
+    position: fixed;
+    bottom:30px;
+    right: 30px;
+}
+
+.upIcon:hover {
+    opacity: .5;
+}

@@ -1,0 +1,12 @@
+.serach_wrapper {
+    display: block;
+}
+
+.serach_wrapper button {
+    margin-left: -30px;
+}
+
+.serach_wrapper .search_icon {
+    color: blueviolet;
+    fill: blueviolet;
+}

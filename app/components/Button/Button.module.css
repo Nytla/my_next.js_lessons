@@ -1,0 +1,47 @@
+.button {
+    display: inline-block;
+    box-sizing: border-box;
+    padding: 10px;
+    margin: 10px;
+    cursor: pointer;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.primary {
+    color: white;
+    background-color: green;
+}
+
+.ghost {
+    color: black;
+    background-color: none;
+    border: 1px solid gray;
+}
+
+.primary:hover, .ghost:hover {
+    color: var(--button-hover);
+}
+
+.arrow {
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.right {
+    transition: all 0.2s;
+}
+
+.right img {   
+    fill: white;
+    stroke: red;
+    color: white;
+}
+
+.down {
+    transform: rotate(90deg);
+    transition: all 0.2s;
+}

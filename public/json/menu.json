@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "0",
+      "title": "Home",
+      "url": "/"
+    },
+    {
+      "id": "1",
+      "title": "About",
+      "url": "/about"
+    },
+    {
+      "id": "2",
+      "title": "News",
+      "url": "/news"
+    },
+    {
+      "id": "3",
+      "title": "Team",
+      "url": "/about/team"
+    },
+    {
+      "id": "4",
+      "title": "Product [alias]",
+      "url": "/products/first"
+    },
+    {
+      "id": "5",
+      "title": "Prod [id]",
+      "url": "/prod/123"
+    },
+    {
+      "id": "6",
+      "title": "Scroll",
+      "url": "/scroll/"
+    }
+  ]
+}

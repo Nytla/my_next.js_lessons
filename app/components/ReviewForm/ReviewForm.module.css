@@ -1,0 +1,41 @@
+.ReviewFormWrapper {
+    border: 2px solid #ccc;
+    max-width: 500px;
+    margin: 10px;
+    padding: 10px;
+}
+
+.ReviewForm {
+    display: grid;
+    grid-template-columns: [start] auto 1fr [end];
+    justify-items: auto;
+    gap: 20px;
+}
+
+.ReviewForm h4 {
+    text-align: left;
+}
+
+.success {
+    color: green;
+    font-size: 12px;
+    font-weight: 600;
+    display: none;
+}
+
+.fail {
+    color: red;
+    font-size: 12px;
+    font-weight: 600;
+    /* display: none; */
+}
+
+@media screen and (max-width: 420px) {
+    .ReviewForm h4 {
+        text-align: left;
+    }
+    .ReviewForm {
+        grid-template-columns: [start] auto [end];
+        gap: 0 15px;
+    }
+}

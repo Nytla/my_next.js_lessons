@@ -1,0 +1,48 @@
+.tag {
+    display: inline-block;
+    box-sizing: border-box;
+    margin-right: 10px;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+
+.tag a:hover {
+    opacity: 0.7;
+}
+
+.small {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 12px;
+}
+
+.medium {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 16px;
+}
+
+.ghost {
+    border: 1px solid #ebebeb;
+}
+
+.red {
+    color: white;
+    background-color: red;
+}
+
+.grey {
+    color: white;
+    background-color: gray;
+}
+
+.green {
+    color: white;
+    background-color: green;
+}
+
+.primary {
+    border: 1px solid #cccccc;
+    color: black;
+    background-color: none;
+}
